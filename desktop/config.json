@@ -1,0 +1,7 @@
+{
+  "screenshot_interval": 600,
+  "server_port": 8765,
+  "image_quality": 85,
+  "max_screenshots": 50,
+  "auto_start": false
+}

@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+
+# PyInstaller
+desktop/dist/
+desktop/build/
+
+# Screenshots (generated at runtime)
+desktop/screenshots/
+
+# Logs
+*.log
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Flutter
+mobile/screenshot_sync_mobile/.dart_tool/
+mobile/screenshot_sync_mobile/.packages
+mobile/screenshot_sync_mobile/build/
+mobile/screenshot_sync_mobile/.flutter-plugins
+mobile/screenshot_sync_mobile/.flutter-plugins-dependencies
