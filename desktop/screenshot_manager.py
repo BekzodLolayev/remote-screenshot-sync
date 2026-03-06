@@ -61,7 +61,7 @@ class ScreenshotManager:
             import pyautogui
 
             return pyautogui.screenshot()
-        except Exception as e:
+        except BaseException as e:
             logger.warning(f"pyautogui screenshot failed: {e}")
 
         try:
@@ -69,7 +69,7 @@ class ScreenshotManager:
             from PIL import ImageGrab
 
             return ImageGrab.grab()
-        except Exception as e:
+        except BaseException as e:
             logger.warning(f"ImageGrab screenshot failed: {e}")
 
         try:
